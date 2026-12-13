@@ -1,0 +1,29 @@
+Columna,Metric_ID,Horizonte,Contenedor,Etiqueta,Rol
+P_Max,301ba3d3-c585-444b-9d82-5d8a1c3210c1,Max,kpis,Ø-Performance pro Jahr (Max),descripcion_o_reserva
+P_5y,302f1450-f244-4b38-b708-8cbd5e78997f,5y,kpis,Ø-Performance pro Jahr (5 Jahre),descripcion_o_reserva
+P_3y,4e27e24d-154e-4d6f-95d7-99fc78772e26,3y,kpis,Ø-Performance pro Jahr (3 Jahre),LPA
+P_1y,e60e2563-7ebb-4212-917d-c2164be59e83,1y,kpis,Performance (1 Jahr),sensibilidad_predefinida
+V_Max,922753ef-11f0-41e3-b131-a9fd62385103,Max,kpis,Volatilität (Max),descripcion_o_reserva
+V_5y,934eae97-014d-4de6-a2e3-31c785c7cff3,5y,kpis,Volatilität (5 Jahre),descripcion_o_reserva
+V_3y,7f17108e-7b41-409e-bca3-f36e39b992a6,3y,kpis,Volatilität (3 Jahre),LPA
+V_1y,b9988941-8f98-4e9a-87e1-9fe5de38c6e1,1y,kpis,Volatilität (1 Jahr),descripcion_o_reserva
+Drawdown_Max,156c7618-d149-4797-84dd-cb53ed0e3e7f,Max,otherKeyRiskIndicators,Maximaler Verlust,estado_observado
+RetRisk_Max,3cdf9b5d-5333-4d50-95fa-e6b3cc74095a,Max,otherKeyRiskIndicators,Rendite/Risiko,descripcion_o_reserva
+Sharpe_Max,247efadd-0e2a-4071-bb39-916f178134b9,Max,otherKeyRiskIndicators,Sharpe Ratio,descripcion_o_reserva
+Sortino_Max,23cde6da-2e7a-4ebb-aded-3c7ed6a95efc,Max,otherKeyRiskIndicators,Sortino Ratio,descripcion_o_reserva
+Drawdown_5y,325d66b3-83f9-4da5-97b6-367e3ae0e65b,5y,otherKeyRiskIndicators,Maximaler Verlust,descripcion_o_reserva
+RetRisk_5y,271c3ce1-db4f-4612-91a5-0a28036481a1,5y,otherKeyRiskIndicators,Rendite/Risiko,descripcion_o_reserva
+Sharpe_5y,f86a3149-fdbd-4ff3-92f9-f4fd13e45feb,5y,otherKeyRiskIndicators,Sharpe Ratio,descripcion_o_reserva
+Sortino_5y,35fb8a49-1ea0-45f8-af34-9f26550ba654,5y,otherKeyRiskIndicators,Sortino Ratio,descripcion_o_reserva
+Drawdown_3y,5fea29c5-e16a-4c9b-894f-046705db8b7a,3y,otherKeyRiskIndicators,Maximaler Verlust,LPA
+RetRisk_3y,a7084adf-a841-4a72-8083-e99ba9005ec2,3y,otherKeyRiskIndicators,Rendite/Risiko,descripcion_o_reserva
+Sharpe_3y,c5c37470-e453-4e5d-97c3-be01cd03a0fd,3y,otherKeyRiskIndicators,Sharpe Ratio,descripcion_o_reserva
+Sortino_3y,87e94184-f96f-4e6b-a87d-244b5c6f265b,3y,otherKeyRiskIndicators,Sortino Ratio,descripcion_o_reserva
+Drawdown_1y,795041ac-1d8e-4d7c-b108-5618439f641b,1y,otherKeyRiskIndicators,Maximaler Verlust,descripcion_o_reserva
+RetRisk_1y,76a8d7a5-e357-4bbd-9c5e-5e670db9dcf0,1y,otherKeyRiskIndicators,Rendite/Risiko,descripcion_o_reserva
+Sharpe_1y,2f3c199d-21b7-4994-b9d0-3e723702a44b,1y,otherKeyRiskIndicators,Sharpe Ratio,descripcion_o_reserva
+Sortino_1y,a64b430a-70de-48e8-a13a-3cfdb801c8f1,1y,otherKeyRiskIndicators,Sortino Ratio,descripcion_o_reserva
+BetaSP_1y,b43cf158-9af8-4839-a0cb-c810cd4e3417,1y,beta,Beta S&P 500,descripcion_o_reserva
+BetaSP_3y,57a71358-3974-46e7-857f-2276d4061c95,3y,beta,Beta S&P 500,LPA
+BetaSP_5y,6e14bb39-6662-48d7-9e1c-0b34c30a0357,5y,beta,Beta S&P 500,descripcion_o_reserva
+BetaSP_10y,949c4be8-9512-41a6-8e4c-7fc089694cd5,10y,beta,Beta S&P 500,descripcion_o_reserva

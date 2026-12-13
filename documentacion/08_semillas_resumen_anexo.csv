@@ -1,0 +1,40 @@
+script,uso,base,minimo,maximo,n_valores
+02_validacion_extraccion.R,Seleccion de 30 fichas aleatorias,20010535,20010535,20010535,1
+03_division_y_transformacion.R,Division por gestor,20010530,20010530,20010530,1
+03_division_y_transformacion.R / 00_clustvarsel.R,Comprobacion clustvarsel,20010536,20010536,20010536,1
+04_lpa_exploracion.R / 00_funciones.R,MCD de exploracion,20010531,20010531,20010531,1
+04_lpa_exploracion.R,Subconjuntos de las 20 partidas,20010531,20010532,20010551,20
+05_blrt.R,Un flujo RNG para todas las comparaciones BLRT,20010531,20010531,20010531,1
+06_estabilidad_bootstrap.R,Sorteo de gestores e inicializacion en cada remuestra,20010532,20010533,20010632,100
+07_kmedias.R,"K-medias, nstart=50",20010533,20010533,20010533,1
+08_confirmacion.R,Reestimacion G fijo,20010531,20010532,20010551,20
+08_confirmacion.R,Grade completa de confirmacion,20010531,20010532,20010551,20
+09_multiverso.R,Seleccion de una cartera por gestor,20010534,20010534,20010534,1
+09_multiverso.R,"20 partidas, alternativa 1",20010531,20010532,20010551,20
+09_multiverso.R,"20 partidas, alternativa 2",20010531,20010532,20010551,20
+09_multiverso.R,"20 partidas, alternativa 3",20010531,20010532,20010551,20
+09_multiverso.R,"20 partidas, alternativa 4",20010531,20010532,20010551,20
+09_multiverso.R,"20 partidas, alternativa 5",20010531,20010532,20010551,20
+09_multiverso.R,"20 partidas, alternativa 6",20010531,20010532,20010551,20
+09_multiverso.R,"20 partidas, alternativa 7",20010531,20010532,20010551,20
+09_multiverso.R,"20 partidas sin Drawdown, adicional",20010531,20010532,20010551,20
+10_descripcion_perfiles.R,Muestra grafica HJ de 5000 carteras,20010533,20010533,20010533,1
+Complementares G2,20 partidas de exploracion,20010531,20010532,20010551,20
+Complementares G2,20 partidas en mitad reutilizada,20010531,20010532,20010551,20
+Complementares G2,100 remuestras por gestor e inicializacion,20010532,20010533,20010632,100
+Complementares G3,20 partidas de exploracion,20010531,20010532,20010551,20
+Complementares G3,20 partidas en mitad reutilizada,20010531,20010532,20010551,20
+Complementares G3,100 remuestras por gestor e inicializacion,20010532,20010533,20010632,100
+Complementares G4,20 partidas de exploracion,20010531,20010532,20010551,20
+Complementares G4,20 partidas en mitad reutilizada,20010531,20010532,20010551,20
+Complementares G4,100 remuestras por gestor e inicializacion,20010532,20010533,20010632,100
+Complementares G7,20 partidas de exploracion,20010531,20010532,20010551,20
+Complementares G7,20 partidas en mitad reutilizada,20010531,20010532,20010551,20
+Complementares G7,100 remuestras por gestor e inicializacion,20010532,20010533,20010632,100
+Complementares G10,20 partidas de exploracion,20010531,20010532,20010551,20
+Complementares G10,20 partidas en mitad reutilizada,20010531,20010532,20010551,20
+Complementares G10,100 remuestras por gestor e inicializacion,20010532,20010533,20010632,100
+09_multiverso.R,"MCD: 4 indicadores, con ruido, una cartera por gestor",20010531,20010531,20010531,1
+09_multiverso.R,"MCD: 4+P1y, con ruido, todas",20010531,20010531,20010531,1
+09_multiverso.R,"MCD: 4+P1y, con ruido, una cartera por gestor",20010531,20010531,20010531,1
+09_multiverso.R,MCD: sin Drawdown adicional,20010531,20010531,20010531,1

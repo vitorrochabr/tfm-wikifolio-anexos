@@ -1,0 +1,11 @@
+# Datos, identificadores y resultados individuales excluidos
+**/datos/**
+**/resultados/**
+**/resultados_prueba/**
+**/bibliotecas_R/**
+*.rds
+*.RData
+.Rhistory
+*.log
+**/MANIFIESTO.*
+**/.ejecucion_activa/**
